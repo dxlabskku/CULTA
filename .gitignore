@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Run outputs / caches / logs
+outputs/
+*.log
+
+# TTS worker virtualenv (see requirements.txt)
+.tts_venv/
+.tts_venv
+
+# Media and model files
+*.mp4
+*.mkv
+*.avi
+*.mov
+*.wav
+*.pt
+*.safetensors
+
+# Local / editor
+.vscode/
+.idea/
+.DS_Store
+.env
+
+fonts/

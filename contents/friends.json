@@ -1,0 +1,8 @@
+{
+  "title": "Friends",
+  "genre": "sitcom",
+  "voice_mode": "preset",
+  "character_voices": {"monica": "sohee", "rachel": "serena", "phoebe": "vivian",
+                       "ross": "aiden", "chandler": "ryan", "joey": "uncle_fu"},
+  "overrides": {"work_line": "a 'Friends' line"}
+}
